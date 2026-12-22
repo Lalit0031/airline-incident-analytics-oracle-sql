@@ -26,7 +26,7 @@ In the master workbook, **Tab_Sequence** supplies values to **1.Parent** and **2
 
 For example, row 4 of **1.Parent** contains airline 10, Aer Lingus, headquartered in Dublin. Row 4 of **2.Child** links incident 1000 to that airline. The same IDs appear in both CSV exports and the SQL script.
 
-![Airline and Airline Incident relationship](database_design/ERD.png)
+![Airline and Airline Incident relationship](database_design/AFI_ERD.png)
 
 Each airline can have zero or more incidents. Only 21 airlines have incidents in this sample. [Question 19](results/Q19.pdf) shows how the latest incident per airline can be displayed alongside its historical count.
 
