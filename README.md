@@ -63,25 +63,7 @@ Start SQL\*Plus in the repository root and connect to a fresh practice schema wi
 @database_setup/DDL_Airline_Flight_Incidents_2026.sql
 ```
 
-Check for **41 rows in Airline** and **101 rows in Airline_Incident**. Run any question in the same session.
-
-```sql
-@queries/Q12.sql
-@queries/Q19.sql
-@queries/Q20.sql
-```
-
-The original dates remain in the supplied format, such as `'24-Apr-18'`. The setup script sets English month names and `DD-MON-RR` for Oracle date conversion. The two-digit year uses Oracle’s rolling century convention. After reconnecting, restore the session settings before running the queries.
-
-```sql
-ALTER SESSION SET NLS_DATE_LANGUAGE = 'ENGLISH';
-ALTER SESSION SET NLS_DATE_FORMAT = 'DD-MON-RR';
-ALTER SESSION SET NLS_NUMERIC_CHARACTERS = '.,';
-SET LINESIZE 220
-SET PAGESIZE 100
-```
-
-The original schema stores fleet age as text. Q18 converts it to a number for statistical calculations and sorts by the stored text. The queries retain SQL\*Plus commands such as `BREAK` and `CLEAR BREAKS` for grouped output.
+Check for **41 rows in Airline** and **101 rows in Airline_Incident**. 
 
 ## Query and result index
 
