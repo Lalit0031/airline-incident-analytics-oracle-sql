@@ -57,8 +57,6 @@ The links open the SQL files that demonstrate each technique.
 
 ## Oracle setup
 
-Start SQL\*Plus in the repository root and connect to a fresh practice schema with permission to create tables and enough storage quota. Run the setup once. It commits the inserts, so use a session without pending work. It stops on SQL errors and leaves existing tables in place.
-
 ```sql
 @database_setup/DDL_Airline_Flight_Incidents_2026.sql
 ```
@@ -66,8 +64,6 @@ Start SQL\*Plus in the repository root and connect to a fresh practice schema wi
 Check for **41 rows in Airline** and **101 rows in Airline_Incident**. 
 
 ## Query and result index
-
-Each question number opens its full original wording. The PDFs reproduce the submitted output and explanations, with the terminal prompts removed for privacy. They document the original runs. The repackaged scripts have not been rerun in Oracle.
 
 | Question | Functions and expressions | SQL | Result and explanation |
 |---|---|---|---|
