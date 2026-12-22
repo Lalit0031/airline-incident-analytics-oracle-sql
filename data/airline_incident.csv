@@ -1,0 +1,102 @@
+Incident_Id,Airline_Id,Incident_Date,Incident_Phase,Incident_Category,Incident_Grade,Severity_Level,Incident_Source,Incident_Description,Aircraft_Model,Disruption_Level,Injury_Count,Fatality_Count,Responsible_Party,Responsibility_Status,Estimated_Airline_Cost,Fine_Amount,Regulatory_Action,Case_Status
+1000,10,24-Apr-18,Pre-flight,Operational,Occurrence,Minor,Investigation Notification,Engine Vibration,Airbus A321,Low,0,1,Ground Handler,Not Determined,960000,33000,Fine,Open
+1100,10,24-Jan-20,Taxi,Environmental,Incident,Moderate,Air Traffic Control,Passenger Altercation,Airbus A321,Medium,0,1,Airport Operator,Confirmed,600000,77000,Fine,Closed
+1200,10,28-Jun-20,Climb,Environmental,Occurrence,Minor,Pilot Report,Lavatory Smoking,Airbus A321,High,0,0,Weather,Confirmed,840000,77000,Warning,Open
+1300,10,09-Jan-22,Approach,Environmental,Incident,Minor,Passenger Complaint,Pressurisation Fault,Airbus A321,Severe,0,0,Weather,Not Determined,480000,66000,Fine,Open
+1400,10,18-Oct-22,Approach,Environmental,Incident,Moderate,Airport Operator,Engine Vibration,Airbus A321,Medium,5,1,Weather,Not Determined,240000,77000,Warning,Open
+1500,10,23-Nov-22,Approach,Technical,Incident,Minor,Maintenance Report,Fuel Discrepancy,Airbus A321,Medium,1,1,Airline,Confirmed,360000,55000,Warning,Closed
+1600,10,21-Aug-25,Approach,Environmental,Occurrence,Minor,Cabin Crew Report,Hydraulic Fault,Airbus A321,Low,1,0,Weather,Confirmed,480000,22000,Suspension,Open
+1700,20,27-Jun-16,Descent,Passenger Behaviour,Serious Incident,Moderate,Pilot Report,Tail Strike,Airbus A220-300,Medium,3,0,Passenger,Confirmed,480000,88000,Fine,Open
+1800,20,18-Apr-17,Climb,Passenger Behaviour,Serious Incident,Moderate,Pilot Report,Drone Sighting,Airbus A220-300,Medium,1,0,Passenger,Confirmed,1080000,44000,Fine,Open
+1900,20,03-Dec-18,Taxi,Operational,Incident,Minor,Pilot Report,Crosswind Limit,Airbus A319,Low,0,1,Air Traffic Control,Confirmed,360000,33000,Fine,Under Investigation
+2000,20,11-May-23,Descent,Environmental,Incident,Moderate,Cabin Crew Report,Autopilot Fault,Airbus A220-300,Medium,5,1,Weather,Confirmed,1080000,33000,Suspension,Closed
+2100,20,27-Jun-24,Landing,Environmental,Occurrence,Minor,Airport Operator,Bird Strike,Airbus A220-300,Low,0,0,Weather,Not Determined,960000,44000,Suspension,Open
+2200,20,06-Sep-24,Climb,Technical,Occurrence,Minor,Cabin Crew Report,Fog Diversion,Airbus A319,Low,0,1,Airline,Confirmed,240000,66000,Fine,Closed
+2300,20,27-Apr-25,Cruise,Technical,Incident,Moderate,Passenger Complaint,Brake Overheat,Airbus A319,Medium,1,0,Airline,Not Determined,240000,88000,Warning,Closed
+2400,30,03-Sep-16,Approach,Environmental,Occurrence,Minor,Air Traffic Control,Bird Strike,De Havilland Dash 8-Q400,Low,0,0,Airport Operator,Confirmed,1080000,55000,Warning,Under Investigation
+2500,30,09-May-17,Cruise,Passenger Behaviour,Occurrence,Minor,Cabin Crew Report,Airside Breach,Bombardier CRJ900,High,0,0,Passenger,Confirmed,840000,55000,Fine,Closed
+2600,30,26-Aug-20,Descent,Passenger Behaviour,Occurrence,Minor,Airport Operator,Passenger Altercation,Bombardier CRJ900,Low,1,1,Passenger,Confirmed,1080000,99000,Fine,Closed
+2700,30,02-Apr-24,Approach,Environmental,Occurrence,Minor,Ground Handling Report,Runway Incursion,Bombardier CRJ900,Low,0,1,Wildlife,Confirmed,480000,44000,Suspension,Closed
+2800,40,16-Aug-15,Descent,Security,Incident,Moderate,Ground Handling Report,Lightning Strike,Airbus A330-300,Medium,5,1,Third Party,Not Determined,360000,66000,Fine,Under Investigation
+2900,40,24-Oct-16,Pre-flight,Security,Incident,Minor,Ground Handling Report,Unattended Baggage,Airbus A320neo,Medium,0,0,Airport Operator,Not Determined,360000,66000,Suspension,Open
+3000,40,22-Oct-23,Pre-flight,Environmental,Incident,Minor,Ground Handling Report,Ice Accumulation,Airbus A320neo,Low,0,0,Wildlife,Confirmed,480000,77000,Suspension,Under Investigation
+3100,40,31-Oct-23,Taxi,Environmental,Incident,Minor,Ground Handling Report,Brake Overheat,Airbus A320neo,Low,1,0,Weather,Confirmed,360000,77000,Fine,Closed
+3200,50,18-Oct-16,Climb,Technical,Incident,Minor,Pilot Report,Bird Strike,Boeing 767-300F,High,0,1,Maintenance Provider,Confirmed,360000,66000,Suspension,Open
+3300,50,21-Nov-17,Cruise,Technical,Accident,Critical,Investigation Notification,Intoxicated Passenger,Boeing 767-300F,Severe,10,0,Maintenance Provider,Confirmed,840000,22000,Warning,Under Investigation
+3400,50,13-May-19,Descent,Passenger Behaviour,Incident,Moderate,Passenger Complaint,Pressurisation Fault,Boeing 737 MAX 8,Medium,2,0,Passenger,Confirmed,240000,66000,Suspension,Under Investigation
+3500,50,17-Jun-19,Descent,Passenger Behaviour,Occurrence,Minor,Ground Handling Report,Fuel Discrepancy,Boeing 767-300F,Low,0,0,Passenger,Confirmed,480000,55000,Fine,Under Investigation
+3600,50,18-Jun-26,Taxi,Operational,Occurrence,Minor,Cabin Crew Report,Autopilot Fault,Boeing 737 MAX 8,Low,0,0,Ground Handler,Not Determined,960000,88000,Fine,Under Investigation
+3700,60,03-Jan-18,Cruise,Passenger Behaviour,Incident,Minor,Pilot Report,Passenger Altercation,Embraer E190,Low,0,0,Passenger,Confirmed,480000,44000,Suspension,Under Investigation
+3800,60,06-Feb-18,Taxi,Operational,Incident,Moderate,Passenger Complaint,Airside Breach,Embraer E175,Medium,2,1,Airline,Confirmed,480000,55000,Warning,Closed
+3900,60,15-Apr-18,Cruise,Environmental,Occurrence,Minor,Pilot Report,Fog Diversion,Embraer E195-E2,Low,0,0,Wildlife,Confirmed,1080000,77000,Warning,Open
+4000,60,02-Apr-23,Landing,Operational,Serious Incident,Major,Passenger Complaint,Ground Damage,Embraer E195-E2,High,14,1,Ground Handler,Not Determined,840000,88000,Suspension,Open
+4100,80,25-May-15,Landing,Environmental,Incident,Moderate,Investigation Notification,Crosswind Limit,Boeing 737-800,Low,5,0,Weather,Not Determined,720000,77000,Suspension,Closed
+4200,80,13-Jan-16,Take-off,Technical,Accident,Major,Passenger Complaint,Engine Vibration,Boeing 767-300F,High,6,0,Airline,Not Determined,600000,55000,Fine,Closed
+4300,80,22-Jun-16,Cruise,Technical,Incident,Minor,Pilot Report,Lightning Strike,Boeing 767-300F,Low,1,0,Maintenance Provider,Not Determined,1080000,55000,Warning,Open
+4400,80,13-Jun-17,Landing,Technical,Occurrence,Minor,Ground Handling Report,Tail Strike,Boeing 767-300F,Low,0,0,Maintenance Provider,Confirmed,960000,66000,Warning,Open
+4500,80,27-Sep-17,Pre-flight,Operational,Occurrence,Minor,Cabin Crew Report,Pressurisation Fault,Boeing 737-800,Low,1,1,Airline,Under Investigation,960000,33000,Fine,Closed
+4600,80,14-Apr-22,Climb,Technical,Serious Incident,Major,Airport Operator,Engine Vibration,Boeing 767-300F,Medium,7,1,Airline,Confirmed,600000,22000,Suspension,Under Investigation
+5200,100,27-Aug-15,Approach,Operational,Incident,Moderate,Ground Handling Report,Pressurisation Fault,Cessna 208 Caravan,Medium,0,1,Ground Handler,Not Determined,240000,88000,Suspension,Closed
+5300,100,19-Aug-16,Approach,Technical,Serious Incident,Major,Airport Operator,Tail Strike,Cessna 208 Caravan,High,18,1,Airline,Not Determined,1080000,55000,Fine,Under Investigation
+5400,100,17-Jul-22,Pre-flight,Operational,Incident,Minor,Pilot Report,Autopilot Fault,ATR 42-500,Low,0,1,Airline,Not Determined,840000,66000,Fine,Open
+5500,100,03-Feb-23,Descent,Environmental,Incident,Moderate,Pilot Report,Ground Damage,ATR 42-500,Medium,5,0,Wildlife,Not Determined,840000,88000,Warning,Closed
+5600,110,02-Jan-18,Climb,Passenger Behaviour,Serious Incident,Moderate,Maintenance Report,Bird Strike,Boeing 787-9,Medium,5,1,Passenger,Confirmed,360000,88000,Suspension,Open
+5700,110,01-Apr-22,Approach,Environmental,Incident,Minor,Air Traffic Control,Engine Vibration,Boeing 787-9,Low,0,0,Weather,Confirmed,480000,99000,Fine,Closed
+5800,110,22-Jul-24,Approach,Security,Serious Incident,Moderate,Passenger Complaint,Fog Diversion,Boeing 787-9,Medium,1,0,Airport Operator,Confirmed,960000,22000,Warning,Under Investigation
+5900,110,16-Jun-25,Pre-flight,Security,Incident,Minor,Airport Operator,Ground Damage,Boeing 787-9,Low,1,1,Airline,Confirmed,600000,88000,Warning,Open
+6000,110,22-Nov-25,Taxi,Security,Incident,Moderate,Maintenance Report,Fuel Discrepancy,Boeing 787-9,Medium,1,1,Airline,Confirmed,720000,33000,Warning,Closed
+6100,120,10-Sep-17,Taxi,Operational,Incident,Minor,Cabin Crew Report,Engine Vibration,Airbus A330-300,Low,0,0,Air Traffic Control,Confirmed,840000,88000,Suspension,Closed
+6200,120,15-Mar-19,Climb,Technical,Incident,Minor,Ground Handling Report,Ground Damage,Airbus A330-300,Medium,1,1,Aircraft Manufacturer,Confirmed,240000,88000,Suspension,Closed
+6300,120,22-Aug-21,Approach,Technical,Incident,Minor,Airport Operator,Drone Sighting,Airbus A330-300,Low,0,1,Airline,Not Determined,600000,77000,Warning,Closed
+6400,120,23-Aug-22,Taxi,Technical,Incident,Minor,Ground Handling Report,Engine Vibration,Airbus A320neo,Medium,0,0,Airline,Confirmed,1080000,44000,Warning,Under Investigation
+6500,130,22-Dec-18,Taxi,Operational,Incident,Minor,Ground Handling Report,Runway Incursion,Boeing 767-300F,Low,2,0,Air Traffic Control,Not Determined,1080000,33000,Suspension,Closed
+6600,130,29-Jan-20,Approach,Technical,Occurrence,Minor,Airport Operator,Passenger Altercation,Boeing 767-300F,Low,0,1,Aircraft Manufacturer,Confirmed,600000,88000,Fine,Open
+6700,130,02-Mar-21,Take-off,Technical,Incident,Moderate,Investigation Notification,Ice Accumulation,Boeing 737-800,Medium,2,1,Maintenance Provider,Not Determined,360000,22000,Warning,Under Investigation
+6800,130,23-Aug-25,Cruise,Technical,Incident,Minor,Ground Handling Report,Lightning Strike,Boeing 737-800,Low,0,0,Airline,Confirmed,960000,99000,Suspension,Open
+8300,190,16-Jan-16,Take-off,Technical,Incident,Moderate,Cabin Crew Report,Lavatory Smoking,Boeing 777F,Medium,1,1,Aircraft Manufacturer,Under Investigation,240000,88000,Suspension,Under Investigation
+8400,190,31-Oct-24,Taxi,Operational,Incident,Moderate,Ground Handling Report,Hydraulic Fault,Boeing 737-800,Medium,3,1,Airline,Not Determined,360000,55000,Suspension,Under Investigation
+8500,190,07-Jan-25,Climb,Passenger Behaviour,Incident,Minor,Cabin Crew Report,Fuel Discrepancy,Boeing 777F,Low,0,1,Passenger,Confirmed,600000,99000,Warning,Closed
+8600,200,05-Nov-16,Descent,Passenger Behaviour,Occurrence,Minor,Airport Operator,Ice Accumulation,Airbus A321,Low,1,1,Passenger,Confirmed,240000,33000,Fine,Closed
+8700,200,13-Jun-19,Approach,Technical,Accident,Critical,Ground Handling Report,Crosswind Limit,Airbus A220-300,Severe,22,1,Aircraft Manufacturer,Confirmed,360000,66000,Suspension,Closed
+8800,200,22-Feb-20,Pre-flight,Operational,Occurrence,Minor,Cabin Crew Report,Engine Vibration,Airbus A220-300,Low,1,1,Airport Operator,Confirmed,1080000,99000,Warning,Under Investigation
+8900,200,27-Jul-22,Descent,Passenger Behaviour,Occurrence,Minor,Air Traffic Control,Fuel Discrepancy,Airbus A220-300,Severe,0,0,Passenger,Confirmed,360000,44000,Warning,Open
+9000,200,27-Aug-24,Taxi,Operational,Occurrence,Minor,Airport Operator,Ice Accumulation,Airbus A321,Low,0,0,Air Traffic Control,Under Investigation,840000,77000,Fine,Closed
+11300,290,01-Feb-17,Take-off,Operational,Incident,Minor,Ground Handling Report,Bird Strike,Boeing 777F,Medium,2,1,Ground Handler,Confirmed,840000,77000,Suspension,Under Investigation
+11400,290,15-Dec-18,Taxi,Operational,Incident,Minor,Passenger Complaint,Pressurisation Fault,Boeing 777F,Severe,0,0,Airport Operator,Confirmed,1080000,77000,Suspension,Under Investigation
+11500,290,28-Mar-20,Landing,Environmental,Incident,Moderate,Ground Handling Report,Fuel Discrepancy,Boeing 777F,Medium,5,0,Airport Operator,Under Investigation,1080000,55000,Warning,Under Investigation
+11600,290,10-Aug-20,Approach,Operational,Occurrence,Minor,Airport Operator,Intoxicated Passenger,Boeing 777F,Low,1,1,Airline,Confirmed,360000,55000,Suspension,Open
+11700,290,02-Oct-22,Approach,Technical,Occurrence,Minor,Investigation Notification,Autopilot Fault,Boeing 777F,Low,0,1,Aircraft Manufacturer,Confirmed,720000,22000,Warning,Open
+11800,290,02-Mar-23,Cruise,Passenger Behaviour,Incident,Minor,Maintenance Report,Lavatory Smoking,Boeing 777F,Medium,2,1,Passenger,Confirmed,960000,22000,Warning,Closed
+11900,290,14-Feb-26,Approach,Technical,Incident,Moderate,Cabin Crew Report,Unattended Baggage,Boeing 777F,Medium,0,0,Maintenance Provider,Confirmed,360000,22000,Suspension,Open
+12000,300,19-Mar-19,Climb,Environmental,Occurrence,Minor,Airport Operator,Unattended Baggage,Boeing 737 MAX 8,Medium,0,0,Weather,Confirmed,480000,33000,Suspension,Closed
+12100,300,11-Dec-19,Cruise,Passenger Behaviour,Incident,Moderate,Ground Handling Report,Ice Accumulation,Boeing 737 MAX 8,Medium,5,1,Passenger,Not Determined,960000,22000,Fine,Open
+12200,300,24-Mar-21,Landing,Technical,Occurrence,Minor,Airport Operator,Passenger Altercation,Boeing 737 MAX 8,High,1,1,Aircraft Manufacturer,Confirmed,600000,77000,Fine,Under Investigation
+12300,300,03-Apr-22,Taxi,Technical,Incident,Moderate,Airport Operator,Ground Damage,Boeing 737 MAX 8,Medium,2,1,Aircraft Manufacturer,Under Investigation,1080000,88000,Suspension,Closed
+12400,300,24-Sep-24,Pre-flight,Operational,Incident,Minor,Passenger Complaint,Tail Strike,Boeing 737 MAX 8,Medium,0,1,Airline,Confirmed,720000,33000,Warning,Closed
+12500,310,25-Dec-19,Approach,Passenger Behaviour,Incident,Moderate,Pilot Report,Engine Vibration,Boeing 777F,Low,5,0,Passenger,Confirmed,1080000,33000,Suspension,Open
+12600,310,17-Oct-20,Descent,Security,Occurrence,Minor,Investigation Notification,Lavatory Smoking,Boeing 737 MAX 8,Low,1,0,Airline,Confirmed,600000,44000,Warning,Under Investigation
+12700,310,09-Jun-22,Approach,Technical,Occurrence,Minor,Passenger Complaint,Crosswind Limit,Boeing 777F,Low,0,1,Maintenance Provider,Confirmed,720000,66000,Suspension,Under Investigation
+12800,310,26-Oct-23,Cruise,Passenger Behaviour,Incident,Minor,Passenger Complaint,Drone Sighting,Boeing 777F,Severe,1,1,Passenger,Not Determined,960000,55000,Warning,Closed
+12900,310,23-Feb-26,Approach,Operational,Occurrence,Minor,Maintenance Report,Brake Overheat,Boeing 777F,Low,0,1,Ground Handler,Confirmed,960000,99000,Suspension,Closed
+13000,330,13-Aug-17,Approach,Technical,Incident,Minor,Maintenance Report,Lavatory Smoking,De Havilland Dash 8-Q400,Low,0,1,Aircraft Manufacturer,Confirmed,480000,99000,Warning,Under Investigation
+13100,330,28-Dec-19,Descent,Technical,Incident,Moderate,Investigation Notification,Intoxicated Passenger,De Havilland Dash 8-Q400,Medium,0,0,Aircraft Manufacturer,Confirmed,240000,44000,Warning,Open
+13200,330,13-Jan-22,Cruise,Passenger Behaviour,Serious Incident,Moderate,Cabin Crew Report,Pressurisation Fault,De Havilland Dash 8-Q400,Low,2,1,Passenger,Not Determined,480000,22000,Fine,Under Investigation
+13300,330,09-Jul-23,Climb,Passenger Behaviour,Incident,Moderate,Maintenance Report,Pressurisation Fault,De Havilland Dash 8-Q400,Low,5,0,Passenger,Not Determined,600000,22000,Fine,Closed
+13400,330,18-Aug-26,Landing,Operational,Accident,Major,Air Traffic Control,Lightning Strike,De Havilland Dash 8-Q400,High,12,0,Airport Operator,Not Determined,480000,99000,Suspension,Under Investigation
+13500,340,13-Apr-15,Cruise,Passenger Behaviour,Incident,Minor,Pilot Report,Tail Strike,Boeing 737 MAX 8,Severe,2,1,Passenger,Under Investigation,960000,66000,Fine,Under Investigation
+13600,340,29-Mar-16,Approach,Technical,Incident,Minor,Maintenance Report,Ice Accumulation,Boeing 767-300F,Low,0,1,Aircraft Manufacturer,Not Determined,840000,66000,Fine,Open
+13700,340,12-Jan-17,Landing,Environmental,Occurrence,Minor,Pilot Report,Ice Accumulation,Boeing 737 MAX 8,Severe,0,1,Weather,Confirmed,600000,44000,Fine,Closed
+13800,340,07-Oct-25,Landing,Technical,Occurrence,Minor,Airport Operator,Ground Damage,Boeing 787-9,Low,2,1,Maintenance Provider,Confirmed,480000,77000,Suspension,Closed
+13900,340,24-Mar-26,Descent,Passenger Behaviour,Occurrence,Minor,Passenger Complaint,Ground Damage,Boeing 787-9,Low,0,1,Passenger,Confirmed,480000,77000,Warning,Closed
+14000,360,06-Mar-17,Landing,Technical,Occurrence,Minor,Maintenance Report,Bird Strike,Boeing 767-300F,High,0,0,Airline,Not Determined,240000,77000,Suspension,Under Investigation
+14100,360,10-May-19,Descent,Environmental,Incident,Minor,Cabin Crew Report,Unattended Baggage,Boeing 767-300F,Medium,0,0,Wildlife,Confirmed,240000,33000,Fine,Open
+14200,360,17-Feb-21,Approach,Operational,Occurrence,Minor,Investigation Notification,Intoxicated Passenger,Boeing 767-300F,Low,1,0,Airport Operator,Confirmed,720000,88000,Warning,Open
+14300,360,04-Jan-23,Descent,Technical,Occurrence,Minor,Airport Operator,Ice Accumulation,Boeing 767-300F,Low,0,0,Maintenance Provider,Not Determined,480000,66000,Fine,Open
+14400,380,06-Apr-16,Cruise,Passenger Behaviour,Occurrence,Minor,Ground Handling Report,Intoxicated Passenger,Airbus A321,Low,1,0,Passenger,Confirmed,360000,33000,Warning,Closed
+14500,380,01-Apr-19,Descent,Environmental,Occurrence,Minor,Ground Handling Report,Unattended Baggage,Airbus A319,Medium,0,0,Weather,Confirmed,720000,66000,Warning,Open
+14600,380,09-Apr-25,Approach,Passenger Behaviour,Incident,Moderate,Cabin Crew Report,Lightning Strike,Airbus A319,Low,3,0,Passenger,Confirmed,480000,55000,Fine,Open
+14700,380,22-Aug-25,Descent,Passenger Behaviour,Occurrence,Minor,Investigation Notification,Crosswind Limit,Airbus A321,Low,1,0,Passenger,Confirmed,840000,77000,Fine,Under Investigation
+14800,390,02-Mar-17,Descent,Passenger Behaviour,Incident,Minor,Maintenance Report,Ice Accumulation,Airbus A220-300,Low,1,0,Passenger,Not Determined,1080000,88000,Suspension,Under Investigation
+14900,390,22-Apr-19,Landing,Technical,Incident,Minor,Investigation Notification,Engine Vibration,Airbus A220-300,Low,1,1,Maintenance Provider,Confirmed,360000,88000,Fine,Under Investigation
+15000,390,13-Apr-20,Climb,Technical,Occurrence,Minor,Ground Handling Report,Pressurisation Fault,Airbus A330-300,Low,1,1,Maintenance Provider,Confirmed,600000,22000,Warning,Under Investigation
+15100,390,19-Oct-25,Taxi,Operational,Incident,Moderate,Ground Handling Report,Runway Incursion,Airbus A220-300,Medium,1,0,Airline,Confirmed,600000,99000,Fine,Under Investigation

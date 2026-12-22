@@ -1,0 +1,42 @@
+Airline_Id,Airline_Name,Headquarters_City,Operating_Status,Founding_Year,Business_Model,Primary_Focus,Service_Regions,Main_Jet_Manufacturer,Aircraft_Types,Fleet_Size,Aircraft_Ownership_Model,Fleet_Average_Age,Safety_Mgt_System,Safety_Training_Level,Major_Incident_Record,Safety_Score,Financial_Stability,Safety_Audit_Status,Num_Passengers_Yr
+10,Aer Lingus,Dublin,Active,1998,Long-Haul,Passenger,Europe,Airbus,A320,99,Mixed,13.3,Partial,Standard,Good,50,Stable,Current,70000
+20,Aer Lingus Cargo,Dublin,Active,1985,Long-Haul,Cargo,Europe,Airbus,A330,84,Leased,21.5,Planned,Advanced,Good,48,Weak,Overdue,90000
+30,Aegean Airlines,Athens,Active,2004,Short-Haul,Passenger,Europe,Airbus,A320,18,Leased,10.4,Partial,Advanced,Excellent,62,Stable,Due,70000
+40,Air France,Paris,Active,2011,Long-Haul,Passenger,Worldwide,Boeing,B777,51,Mixed,11.7,Partial,Advanced,Excellent,73,Stable,Current,90000
+50,airBaltic,Riga,Suspended,1993,Short-Haul,Passenger,Europe,Airbus,A220,39,Mixed,11.6,Implemented,Advanced,Excellent,78,Stable,In Progress,60000
+60,ASL France,Paris,Ceased,2008,Cargo,Cargo,Europe,Boeing,B737,14,Mixed,4.8,Planned,Advanced,Good,62,Stable,In Progress,60000
+70,ASL Ireland,Dublin,Suspended,2015,Cargo,Cargo,Europe,Boeing,B737,7,Leased,13.1,Planned,Standard,Fair,48,Moderate,Overdue,40000
+80,Aurigny,Guernsey,Ceased,1971,Regional,Passenger,"UK, Channel Islands",ATR,ATR 72,84,Owned,19.4,Partial,Advanced,Fair,67,Stable,Overdue,70000
+90,Austrian Airlines,Vienna,Active,2002,Long-Haul,Passenger,Europe,Airbus,A320,51,Leased,16.2,Partial,Standard,Good,62,Stable,Due,20000
+100,British Airways,London,Suspended,2006,Long-Haul,Passenger,Worldwide,Airbus,A320,8,Owned,15.2,Partial,Excellent,Excellent,70,Stable,Current,70000
+110,Blue Islands,Guernsey,Ceased,1989,Regional,Passenger,"UK, Channel Islands",ATR,ATR 72,22,Owned,3.1,Partial,Advanced,Fair,67,Moderate,Due,20000
+120,CargoLogicAir,London,Ceased,1999,Long-Haul,Cargo,Worldwide,Boeing,B747,46,Leased,8.5,Partial,Excellent,Excellent,77,Stable,Due,70000
+130,CityJet,Dublin,Active,1994,Regional,Passenger,Europe,CRJ,CRJ900,26,Owned,20.2,Planned,Advanced,Fair,36,Weak,Current,90000
+140,DHL Air UK,Liverpool,Suspended,2012,Long-Haul,Cargo,Worldwide,Boeing,B777F,7,Mixed,14.2,Implemented,Excellent,Good,76,Strong,Current,60000
+150,DHL Aviation,Shannon,Suspended,2007,Long-Haul,Cargo,Global Cargo,Airbus,A300,7,Mixed,8.4,Implemented,Advanced,Excellent,72,Stable,Current,30000
+160,Eastern Airways,Humberside,Suspended,1990,Regional,Passenger,Europe,Embraer,E190,15,Mixed,10,Planned,Standard,Poor,22,Distressed,Overdue,70000
+170,EasyJet,London,Active,1992,Short-Haul,Passenger,Europe,Airbus,A319,57,Mixed,15,Partial,Advanced,Fair,66,Moderate,In Progress,60000
+180,EasyJet Europe,Dublin,Active,2003,Short-Haul,Passenger,Europe,Airbus,A319,43,Leased,18.3,Partial,Advanced,Good,47,Moderate,Current,90000
+190,Edelweiss Air,Zurich,Suspended,1997,Long-Haul,Passenger,Worldwide,Airbus,A320,29,Mixed,9.9,Partial,Advanced,Excellent,66,Stable,Current,30000
+200,Eirjet,Shannon,Suspended,1980,Charter,Charter,Europe,Airbus,A320,150,Owned,7.8,Implemented,Advanced,Excellent,75,Strong,Current,80000
+210,Emerald Airlines,Dublin,Suspended,2009,Regional,Passenger,Europe,ATR,ATR 72,8,Owned,8.8,Planned,Advanced,Good,59,Moderate,Current,80000
+220,FedEx Express,Shannon,Active,2001,Long-Haul,Cargo,Global Cargo,Boeing,B757F,11,Mixed,14.4,Implemented,Excellent,Good,79,Stable,Due,80000
+230,Iberia,Madrid,Ceased,2013,Long-Haul,Passenger,Europe,Airbus,A320,8,Leased,9,Planned,Standard,Good,48,Moderate,Current,80000
+240,ITA Airways,Rome,Ceased,2010,Long-Haul,Passenger,Europe,Airbus,A320,7,Leased,11,None,Standard,Poor,30,Weak,Overdue,90000
+250,Jet2,Manchester,Ceased,2000,Short-Haul,Passenger,Europe,Airbus,A321,12,Mixed,9.1,Partial,Excellent,Good,77,Stable,Current,30000
+260,Loganair,Glasgow,Active,2006,Regional,Passenger,Europe,ATR,ATR 72,57,Leased,6.9,Implemented,Advanced,Good,77,Stable,Current,30000
+270,Lufthansa,Frankfurt,Active,1996,Long-Haul,Passenger,Worldwide,Boeing,B777,15,Mixed,13.5,None,Standard,Fair,30,Distressed,Overdue,30000
+280,Martinair,Amsterdam,Active,2014,Long-Haul,Cargo,Worldwide,Boeing,B747,9,Mixed,19.3,Partial,Excellent,Good,76,Strong,Current,90000
+290,Polish Airlines,Warsaw,Suspended,1988,Long-Haul,Passenger,Worldwide,Embraer,E170,168,Leased,17.2,Partial,Advanced,Good,61,Stable,In Progress,70000
+300,Ryanair,Dublin,Ceased,1991,Short-Haul,Passenger,Europe,Boeing,B737,93,Leased,11.6,Partial,Excellent,Good,66,Stable,Current,70000
+310,Scandinavian Airlines,Stockholm,Ceased,2005,Long-Haul,Passenger,Europe,Airbus,A320,54,Mixed,5.7,Partial,Advanced,Good,56,Stable,Due,40000
+320,Stobart Air,Dublin,Ceased,1999,Regional,Passenger,Europe,ATR,ATR 72,51,Mixed,5.8,Implemented,Excellent,Excellent,88,Stable,Current,70000
+330,TAP Air Portugal,Lisbon,Ceased,2007,Long-Haul,Passenger,Worldwide,Airbus,A330,11,Owned,9.1,Partial,Excellent,Good,83,Strong,Current,70000
+340,Titan Airways,London,Active,2011,Charter,Charter,Worldwide,Boeing,B757,48,Mixed,16.7,Partial,Excellent,Excellent,73,Stable,Current,70000
+350,TUI Airways,Birmingham,Active,2004,Long-Haul,Passenger,Worldwide,Boeing,B787,55,Owned,9.8,Planned,Advanced,Good,55,Moderate,Overdue,60000
+360,TUI Airways UK,Shannon,Active,1995,Long-Haul,Passenger,Worldwide,Boeing,B787,39,Leased,11.7,Partial,Excellent,Good,73,Strong,Overdue,60000
+370,Virgin Atlantic,London,Ceased,2008,Long-Haul,Passenger,Worldwide,Boeing,B787,7,Owned,5.5,Partial,Standard,Good,58,Stable,In Progress,70000
+380,Hibernian Airlines,Dublin,Suspended,2002,Charter,Charter,Europe,CRJ,CRJ900,9,Leased,15.8,Partial,Advanced,Excellent,70,Stable,Current,80000
+390,Aer Arann Islands,Inverin,Suspended,1994,Regional,Passenger,Ireland,BN,BN-2,16,Mixed,8.5,Planned,Advanced,Fair,42,Moderate,In Progress,70000
+400,Vueling Airlines,Barcelona,Active,2003,Short-Haul,Passenger,Europe,Airbus,A321,59,Leased,21.3,None,Standard,Poor,20,Distressed,Overdue,60000
+410,Wizz Air,Budapest,Active,2004,Short-Haul,Passenger,Europe,Airbus,A321,4,Leased,15,Implemented,Standard,Good,82,Distressed,Overdue,40000
