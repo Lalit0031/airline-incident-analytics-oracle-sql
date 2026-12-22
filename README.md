@@ -22,9 +22,9 @@ Start with [Question 20](questions.md#q20). Each airline processes its unresolve
 
 ## From Excel to Oracle
 
-In the master workbook, **Tab_Sequence** supplies values to **1.Parent** and **2.Child**. These sheets combine field values with the punctuation needed for SQL inserts. **All_Ins** collects the insert fragments, while **DDL AFI** records the schema definitions. The setup script loads airlines first so every incident can reference an existing airline.
+In the master workbook, **Tab_Sequence** supplies values to **Parent** and **Child**. These sheets combine field values with the punctuation needed for SQL inserts. **All_Ins** collects the insert fragments, while **DDL AFI** records the schema definitions. The setup script loads airlines first so every incident can reference an existing airline.
 
-For example, row 4 of **1.Parent** contains airline 10, Aer Lingus, headquartered in Dublin. Row 4 of **2.Child** links incident 1000 to that airline. The same IDs appear in both CSV exports and the SQL script.
+For example, row 4 of **Parent** contains airline 10, Aer Lingus, headquartered in Dublin. Row 4 of **Child** links incident 1000 to that airline. The same IDs appear in both CSV exports and the SQL script.
 
 ![Airline and Airline Incident relationship](database_design/AFI_ERD.png)
 
