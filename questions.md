@@ -159,3 +159,91 @@ Question 26. For airlines with Stable or Moderate financial stability, list safe
 
 [SQL](queries/Q26.sql) · [Result and explanation](results/Q26.pdf)
 
+
+# Extended SQL and data engineering questions
+
+These read-only exercises use the same schema. The result PDFs include reference tables and interview prompts.
+
+## Q27
+
+Question 27. Which airlines have no matching incident in the supplied history? Return their IDs and names in ID order.
+
+[SQL](queries/Q27.sql) · [Result and explanation](results/Q27.pdf)
+
+## Q28
+
+Question 28. Which airlines have no open cases or cases under investigation? Distinguish airlines that have a history from those with no records.
+
+[SQL](queries/Q28.sql) · [Result and explanation](results/Q28.pdf)
+
+## Q29
+
+Question 29. Which incidents fall within the three highest distinct estimated cost levels for each airline? Include all ties and display the incident ID and rank.
+
+[SQL](queries/Q29.sql) · [Result and explanation](results/Q29.pdf)
+
+## Q30
+
+Question 30. Simulate a second delivery of incidents 1000 and 1100. Identify duplicate IDs and return only the most recent copy of each affected record, including the number of copies. Leave the base data unchanged.
+
+[SQL](queries/Q30.sql) · [Result and explanation](results/Q30.pdf)
+
+## Q31
+
+Question 31. Which airlines recorded incidents in at least three consecutive calendar years? Show each qualifying run once, with its start year, end year and duration.
+
+[SQL](queries/Q31.sql) · [Result and explanation](results/Q31.pdf)
+
+## Q32
+
+Question 32. Between consecutive recorded incidents, how many complete calendar days passed without a recorded incident for each airline? Exclude both event dates and retain the earliest interval if tied.
+
+[SQL](queries/Q32.sql) · [Result and explanation](results/Q32.pdf)
+
+## Q33
+
+Question 33. How much does each airline contribute to total fines? Include airlines with zero recorded fines and rank the output by fine amount.
+
+[SQL](queries/Q33.sql) · [Result and explanation](results/Q33.pdf)
+
+## Q34
+
+Question 34. Which airlines have a higher mean estimated cost per incident than the pooled mean for their business model? Include the airline in its model benchmark and show both means.
+
+[SQL](queries/Q34.sql) · [Result and explanation](results/Q34.pdf)
+
+## Q35
+
+Question 35. For each month with an incident, how many incidents were minor, moderate, major or critical? Return one row per observed month.
+
+[SQL](queries/Q35.sql) · [Result and explanation](results/Q35.pdf)
+
+## Q36
+
+Question 36. What are the estimated costs and fines for each airline with incidents, each business model and the complete dataset? Label each subtotal and the grand total.
+
+[SQL](queries/Q36.sql) · [Result and explanation](results/Q36.pdf)
+
+## Q37
+
+Question 37. Find every maximal sequence of at least three consecutive incidents whose estimated costs strictly increase for one airline. Use incident ID to break date ties. Show the endpoints and costs.
+
+[SQL](queries/Q37.sql) · [Result and explanation](results/Q37.pdf)
+
+## Q38
+
+Question 38. Starting with the first observed month and ending with the last, how many incidents were recorded each month? Include months with zero records.
+
+[SQL](queries/Q38.sql) · [Result and explanation](results/Q38.pdf)
+
+## Q39
+
+Question 39. How many records fail each reporting check for missing airline links, missing dates, invalid costs or fines, and missing case status? Include checks with zero failures.
+
+[SQL](queries/Q39.sql) · [Result and explanation](results/Q39.pdf)
+
+## Q40
+
+Question 40. Compare incident IDs and fines in a simulated delivery with the target. Omit ID 1000, increase the fine for 1100 by 100 and add ID 99999 with a fine of 500. Return differences in both directions.
+
+[SQL](queries/Q40.sql) · [Result and explanation](results/Q40.pdf)
